@@ -1,6 +1,8 @@
 blueprint:
   name: Simple Trigger with State Control
   description: >
+    **Version: 1.0**
+
     Turns a light, switch, fan, or other entity on/off based on a single boolean
     trigger, with an optional condition-only State Control check.
   domain: automation
@@ -22,7 +24,7 @@ blueprint:
       description: How long the trigger must remain OFF before turning the target OFF.
       default:
         hours: 0
-        minutes: 0
+        minutes: 10
         seconds: 0
       selector:
         duration: {}
